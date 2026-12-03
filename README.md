@@ -5,12 +5,12 @@ Es un conjunto de herramientas, utilidades y wrappers que sirven para ahorrar ti
 
 ---
 ## Estado del proyecto
-- Los scripts existentes funcionan y actualmente estan siendo usados.
+- Los scripts existentes funcionan y actualmente están siendo usados.
 - A muchos de ellos se les pueden mejorar detalles menores.
-- A medida que se necesiten nuevos se iran añadiendo y mejorando.
+- A medida que se necesiten nuevos se irán añadiendo y mejorando.
 
 ### Ficheros
-- Scripts*: bucle, buscar, cdz, corto, list, lista, q, saegundoPlano, ter
+- Scripts*: bucle, buscar, cdz, corto, list, lista, q, segundoPlano, ter
 - LICENSE: contenido de la licencia
 - README.md: información del proyecto
 - .gitignore: define elementos a ignorar
@@ -49,20 +49,20 @@ Solo se ha de descargar el/los scripts deseados, darles los permisos correctos y
     ./bucle ordenAEjecutar
 ```
 - Se ejecuta en un bucle infinito la orden "ordenAEjecutar"
-- En futuras versiones seañadirá un termporizador por argumentos
+- En futuras versiones se añadirá un temporizador por argumentos
 ### buscar
 ```bash
 
     ./buscar "ficheroBuscado"
 ```
-- Se ejecuta una búsqueda del fichero o directorio llamado "ficheroBuscado" en el directorio raiz y todos los que este contenga
+- Se ejecuta una búsqueda del fichero o directorio llamado "ficheroBuscado" en el directorio raíz y todos los que este contenga
 - En futuras mejoras se añadirá buscar desde un directorio concreto
 ### cdz
 ```bash
 
     ./cdz
 ```
-- Nos lleva al directorio en el que estabamos antes
+- Nos lleva al directorio en el que estábamos antes
 - Útil para no tener que escribir cada vez $OLDPWD
 ### corto
 ```bash
@@ -77,21 +77,21 @@ Solo se ha de descargar el/los scripts deseados, darles los permisos correctos y
 
     ./list
 ```
-- En caso de hacer uso de la recomentación de este README, se estará usando una carpeta para almacenar los scripts y usarlos desde cualquier directorio y sin añadir "./" delante
+- En caso de hacer uso de la recomendación de este README, se estará usando una carpeta para almacenar los scripts y usarlos desde cualquier directorio y sin añadir "./" delante
 - En caso de usar este método, se muestra la lista de scripts donde está el propio script "list", mostrando solo los nombres
 ### lista
 ```bash
 
     ./lista
 ```
-- En caso de hacer uso de la recomentación de este README, se estará usando una carpeta para almacenar los scripts y usarlos desde cualquier directorio y sin añadir "./" delante
+- En caso de hacer uso de la recomendación de este README, se estará usando una carpeta para almacenar los scripts y usarlos desde cualquier directorio y sin añadir "./" delante
 - En caso de usar este método, se muestra la lista de scripts donde está el propio script "lista", mostrando permisos y demás detalles
 ### marcaPendientes
 ```bash
 
     ./marcaPendientes [h|f|d|t] [o] [r] [ruta]
 ```
-- Marca con '*' carpetas/dorectorios/ambos (ocultos o visibles)
+- Marca con '*' carpetas/directorios/ambos (ocultos o visibles)
 - Útil para ir eliminando el '*' a medida que se comprueban los elementos
 ### q
 ```bash
